@@ -8,6 +8,8 @@ function App() {
 
   const handleClick = () => {
  setCount(count + 2)
+
+ mehewhhsbf
  inputRef.current = count ;
   }
    
