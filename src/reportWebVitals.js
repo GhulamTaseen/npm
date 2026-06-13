@@ -20,5 +20,9 @@ const reportWebVitals = onPerfEntry => {
 };
 
 export default reportWebVitals;
+<<<<<<< HEAD
 94tw9erhfeiargogb4ga8gbi49a
 
+=======
+4534tger8tq3g9gbr985h0
+>>>>>>> ea7b95e (conflict from main)

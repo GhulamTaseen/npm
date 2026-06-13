@@ -8,5 +8,9 @@ test('renders learn react link', () => {
 });
 
 
+<<<<<<< HEAD
 489352qtdjbvjkasdpt9qrgjaept49pawFjeap9q349fea95q49f43p9q5fpq3494aGq3p9
+=======
+sitw89e89rhage49a59
+>>>>>>> ea7b95e (conflict from main)
 
